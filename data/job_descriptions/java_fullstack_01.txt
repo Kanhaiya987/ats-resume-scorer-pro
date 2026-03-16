@@ -1,0 +1,17 @@
+Java Full Stack Developer (Fresher / Entry Level) - India
+
+Required Skills:
+Java, Spring Boot, REST API, MySQL, Hibernate, HTML, CSS, JavaScript, React, Git, Postman
+
+Responsibilities:
+Develop backend APIs using Spring Boot
+Integrate MySQL database with Java applications
+Build responsive frontend interfaces using React
+Perform API testing using Postman
+Participate in debugging, bug fixing, and deployment
+Collaborate with team members on feature development
+
+Preferred:
+Strong problem-solving skills
+Knowledge of MVC architecture
+Basic understanding of software development lifecycle

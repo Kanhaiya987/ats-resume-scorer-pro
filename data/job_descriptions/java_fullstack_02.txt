@@ -1,0 +1,12 @@
+Java Full Stack Developer - Entry Level - India
+
+Skills Required:
+Java, OOP, Spring Boot, Hibernate, SQL, MySQL, HTML, CSS, JavaScript, React, RESTful APIs
+
+Job Responsibilities:
+Design and develop backend services using Spring Boot
+Create and consume REST APIs
+Build frontend components using HTML, CSS, JavaScript, and React
+Write optimized SQL queries
+Work with Hibernate for ORM mapping
+Test and debug application modules

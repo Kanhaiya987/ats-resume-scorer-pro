@@ -1,0 +1,12 @@
+Data Analyst - Fresher - India
+
+Required Skills:
+Python, SQL, Excel, Power BI, Data Cleaning, Data Visualization, Statistics
+
+Responsibilities:
+Analyze structured datasets
+Clean and preprocess raw data
+Create dashboards and reports using Power BI
+Write SQL queries for data extraction
+Perform basic statistical analysis
+Generate insights and business recommendations

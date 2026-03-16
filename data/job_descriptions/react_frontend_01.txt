@@ -1,0 +1,12 @@
+React Frontend Developer - Fresher - India
+
+Required Skills:
+React, JavaScript, HTML, CSS, Bootstrap, API Integration, Git
+
+Responsibilities:
+Develop reusable React components
+Build responsive UI pages
+Consume REST APIs from backend services
+Manage state and component lifecycle
+Improve frontend performance and usability
+Collaborate with backend developers for integration

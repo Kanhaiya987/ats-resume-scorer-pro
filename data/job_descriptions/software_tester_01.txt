@@ -1,0 +1,12 @@
+Software Tester / QA Analyst - Entry Level - India
+
+Required Skills:
+Manual Testing, Test Cases, Bug Reporting, API Testing, Postman, SQL, SDLC, STLC
+
+Responsibilities:
+Prepare test cases and test scenarios
+Execute manual testing for web applications
+Report defects and track bugs
+Perform API testing using Postman
+Validate database records using SQL queries
+Support regression and smoke testing

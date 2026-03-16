@@ -1,0 +1,12 @@
+Java Developer - Fresher - India
+
+Required Skills:
+Java, OOP, Collections, Exception Handling, JDBC, MySQL, SQL, Git
+
+Responsibilities:
+Develop Java-based applications
+Use object-oriented programming concepts effectively
+Connect Java applications with databases using JDBC
+Write and optimize SQL queries
+Debug code and fix runtime issues
+Participate in code reviews and testing

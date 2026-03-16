@@ -1,0 +1,12 @@
+Full Stack Developer Intern - India
+
+Required Skills:
+Java, Spring Boot, HTML, CSS, JavaScript, React, MySQL, Git, REST API
+
+Responsibilities:
+Support development of frontend and backend modules
+Build UI screens using HTML, CSS, and JavaScript
+Integrate backend APIs with frontend
+Work with MySQL database operations
+Perform testing and debugging
+Participate in end-to-end feature delivery

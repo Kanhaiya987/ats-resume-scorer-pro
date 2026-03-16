@@ -1,0 +1,12 @@
+Backend Developer Intern - India
+
+Required Skills:
+Java or Python, SQL, REST API, Git, Postman, Problem Solving
+
+Responsibilities:
+Assist in backend API development
+Work with relational databases
+Test endpoints and validate responses
+Support debugging and issue resolution
+Collaborate on feature implementation
+Maintain code quality and documentation

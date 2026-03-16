@@ -1,0 +1,12 @@
+Spring Boot Backend Developer - Fresher - India
+
+Required Skills:
+Java, Spring Boot, REST API, Hibernate, JPA, MySQL, Postman, Git
+
+Responsibilities:
+Build scalable REST APIs using Spring Boot
+Perform CRUD operations with MySQL database
+Use Hibernate and JPA for persistence layer
+Test APIs using Postman
+Debug backend issues and optimize performance
+Collaborate with frontend team for integration

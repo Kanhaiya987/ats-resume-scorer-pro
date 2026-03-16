@@ -1,0 +1,12 @@
+Python Backend Developer - Entry Level - India
+
+Required Skills:
+Python, Flask or Django, REST API, SQL, MySQL, Git, Postman
+
+Responsibilities:
+Develop backend services using Python frameworks
+Create and test REST APIs
+Integrate SQL databases
+Write clean and maintainable code
+Perform debugging and testing
+Work on backend optimization and deployment support

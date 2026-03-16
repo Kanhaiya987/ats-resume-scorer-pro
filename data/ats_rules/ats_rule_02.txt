@@ -1,0 +1,1 @@
+ATS-friendly resumes should avoid heavy tables, images, icons, text boxes, and complex multi-column layouts. Use simple section headings, bullet points, and clean formatting to improve parsing.

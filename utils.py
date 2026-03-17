@@ -1,7 +1,7 @@
 import os
 import re
+import streamlit as st
 import pdfplumber
-from dotenv import load_dotenv
 from google import genai
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -9,9 +9,10 @@ from sklearn.metrics.pairwise import cosine_similarity
 # =========================
 # ENV / CONFIG
 # =========================
-load_dotenv()
+GEMINI_API_KEY = st.secrets.get("GEMINI_API_KEY", os.getenv("GEMINI_API_KEY"))
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+if not GEMINI_API_KEY:
+    raise ValueError("GEMINI_API_KEY not found. Add it in Streamlit secrets or local environment.")
 
 JOB_DESC_FOLDER = "data/job_descriptions"
 ATS_RULES_FOLDER = "data/ats_rules"
